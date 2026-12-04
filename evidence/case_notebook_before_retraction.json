@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "kind": "hypothesis",
+    "text": "Footprints with garden-style loam soil beside the counter point toward Gardener Gradient.",
+    "source": "Clue id C2",
+    "confidence": 0.4,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:30:48",
+    "from_tool": "search_clue",
+    "from_input": "footprints"
+  },
+  {
+    "id": 2,
+    "kind": "clue",
+    "text": "The theft occurred in the cafeteria between 13:00 and 13:30.",
+    "source": "Clue id C1",
+    "confidence": 0.95,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:31:11",
+    "from_tool": "search_clue",
+    "from_input": "time"
+  }
+]

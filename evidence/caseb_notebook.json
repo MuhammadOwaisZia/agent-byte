@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "kind": "clue",
+    "text": "The trophy theft occurred between 15:00 and 15:20.",
+    "source": "Alarm panel log (B1)",
+    "confidence": 0.95,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:36:32",
+    "from_tool": "search_clue",
+    "from_input": "trophy"
+  },
+  {
+    "id": 2,
+    "kind": "clue",
+    "text": "Wet footprints smelling of pool chlorine were found next to the trophy case.",
+    "source": "Caretaker report (B2)",
+    "confidence": 0.5,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:36:32",
+    "from_tool": "search_clue",
+    "from_input": "trophy"
+  },
+  {
+    "id": 3,
+    "kind": "suspect_status",
+    "text": "Coach Kernel was at the pool until 15:25, so he could not have committed the theft before 15:20.",
+    "source": "Pool lifeguard log (B5)",
+    "confidence": 0.95,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:36:32",
+    "from_tool": "search_clue",
+    "from_input": "Kernel"
+  },
+  {
+    "id": 4,
+    "kind": "suspect_status",
+    "text": "Nurse Neuron left the clinic at 15:05 and could have reached the Sports Hall by 15:11, meaning she had opportunity.",
+    "source": "Clinic door badge scan (B6)",
+    "confidence": 0.9,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:36:58",
+    "from_tool": "search_clue",
+    "from_input": "Nurse"
+  },
+  {
+    "id": 5,
+    "kind": "hypothesis",
+    "text": "Nurse Neuron may be connected to the chlorine-smelling footprints.",
+    "source": "Caretaker report (B2) and Nurse Neuron's presence at pool/clinic proximity (hypothetical)",
+    "confidence": 0.4,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:36:58"
+  },
+  {
+    "id": 6,
+    "kind": "suspect_status",
+    "text": "Dean Dropout was in the Admin Block until 15:30, so he could not have committed the theft before 15:20.",
+    "source": "Video call recording (B7)",
+    "confidence": 0.95,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:37:00",
+    "from_tool": "search_clue",
+    "from_input": "Dean"
+  },
+  {
+    "id": 7,
+    "kind": "suspect_status",
+    "text": "Student Softmax left at 15:16 and couldn't have arrived until 15:23, missing the theft window which ended at 15:20.",
+    "source": "Lab sign-out sheet (B8)",
+    "confidence": 0.9,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:37:04",
+    "from_tool": "search_clue",
+    "from_input": "Student"
+  },
+  {
+    "id": 8,
+    "kind": "clue",
+    "text": "UNVERIFIED TIP: The Coach did it, I saw him carrying something shiny!",
+    "source": "Anonymous text message (BT1)",
+    "confidence": 0.2,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:37:10"
+  }
+]

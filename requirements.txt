@@ -1,0 +1,5 @@
+google-genai>=1.0      # Gemini (LLM_PROVIDER=gemini)
+openai>=1.0            # Groq and OpenRouter (LLM_PROVIDER=groq / openrouter)
+anthropic>=2.0         # Claude (LLM_PROVIDER=claude)
+python-dotenv>=1.0
+matplotlib>=3.7        # only for evidence_board.py (side quest)

@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "kind": "hypothesis",
+    "text": "Footprints with garden-style loam soil beside the counter point toward Gardener Gradient.",
+    "source": "Clue id C2",
+    "confidence": 0.4,
+    "status": "retracted",
+    "retract_reason": "Gardener Gradient's alibi and travel time show they could not have reached the cafeteria before 13:33, which is after the theft occurred.",
+    "timestamp": "2026-12-04T18:30:48",
+    "from_tool": "search_clue",
+    "from_input": "footprints",
+    "retracted_at": "2026-12-04T18:32:19"
+  },
+  {
+    "id": 2,
+    "kind": "clue",
+    "text": "The theft occurred in the cafeteria between 13:00 and 13:30.",
+    "source": "Clue id C1",
+    "confidence": 0.95,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:31:11",
+    "from_tool": "search_clue",
+    "from_input": "time"
+  },
+  {
+    "id": 3,
+    "kind": "suspect_status",
+    "text": "Gardener Gradient was in the garden until 13:28, so they could not reach the cafeteria until 13:33. The crime window ended at 13:30, so they are ruled out.",
+    "source": "Sprinkler controller log",
+    "confidence": 0.95,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:31:37",
+    "from_tool": "check_alibi",
+    "from_input": "Gardener Gradient"
+  }
+]

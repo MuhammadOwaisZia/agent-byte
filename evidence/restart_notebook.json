@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "kind": "clue",
+    "text": "The theft of the samosa tray happened inside the 30-minute window from 13:00 to 13:30 (CCTV froze at 13:00, tray found missing at 13:30).",
+    "source": "C1 (Cafeteria CCTV)",
+    "confidence": 0.95,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:12:16",
+    "from_tool": "search_clue",
+    "from_input": "window"
+  },
+  {
+    "id": 2,
+    "kind": "clue",
+    "text": "Prof. Pixel was confirmed in Lecture Hall B from 12:30 until 13:45.",
+    "source": "Class camera + QR attendance (check_alibi)",
+    "confidence": 0.92,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:12:16",
+    "from_tool": "check_alibi",
+    "from_input": "Prof. Pixel"
+  },
+  {
+    "id": 3,
+    "kind": "suspect_status",
+    "text": "Prof. Pixel could not have committed the theft because his earliest possible arrival at the cafeteria (13:55) was after the crime window ended at 13:30.",
+    "source": "C1 (Cafeteria CCTV) + check_alibi (Prof. Pixel) + travel_time (Lecture Hall B)",
+    "confidence": 0.95,
+    "status": "active",
+    "retract_reason": null,
+    "timestamp": "2026-12-04T18:13:13",
+    "from_tool": "check_alibi",
+    "from_input": "Prof. Pixel"
+  },
+  {
+    "id": 4,
+    "kind": "suspect_status",
+    "text": "Chef Tensor could not have committed the theft because his earliest possible arrival at the cafeteria (13:37) was after the crime window ended at 13:30.",
+    "source": "C1 (Cafeteria CCTV) + check_alibi (Chef Tensor) + travel_time (Kitchen)",
+    "confidence": 0.95,
+    "status": "retracted",
+    "retract_reason": "Arithmetic slip: Chef Tensor's confirmed_until was 13:35, plus 2 min travel = 13:37 earliest arrival (correct value kept in the corrected note).",
+    "timestamp": "2026-12-04T18:13:48",
+    "from_tool": "check_alibi",
+    "from_input": "Chef Tensor",
+    "retracted_at": "2026-12-04T18:14:03"
+  }
+]

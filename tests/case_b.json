@@ -1,0 +1,151 @@
+{
+  "case_title": "The Case of the Missing Robotics Trophy",
+  "scene": "Sports Hall",
+  "suspects": [
+    "Coach Kernel",
+    "Nurse Neuron",
+    "Dean Dropout",
+    "Student Softmax"
+  ],
+  "travel_minutes_to_scene": {
+    "Swimming Pool": 3,
+    "Clinic": 6,
+    "Admin Block": 5,
+    "Robotics Lab": 7
+  },
+  "alibis": {
+    "Coach Kernel": {
+      "place": "Swimming Pool",
+      "confirmed_from": "14:00",
+      "confirmed_until": "15:25",
+      "source": "Pool lifeguard log"
+    },
+    "Nurse Neuron": {
+      "place": "Clinic",
+      "confirmed_from": "14:30",
+      "confirmed_until": "15:05",
+      "source": "Clinic door badge scan"
+    },
+    "Dean Dropout": {
+      "place": "Admin Block",
+      "confirmed_from": "14:15",
+      "confirmed_until": "15:30",
+      "source": "Video call recording"
+    },
+    "Student Softmax": {
+      "place": "Robotics Lab",
+      "confirmed_from": "14:40",
+      "confirmed_until": "15:16",
+      "source": "Lab sign-out sheet"
+    }
+  },
+  "clues": [
+    {
+      "id": "B1",
+      "keywords": [
+        "alarm",
+        "time",
+        "window",
+        "display"
+      ],
+      "text": "The trophy case alarm was switched off at 15:00 and the empty case was discovered at 15:20. The theft happened between 15:00 and 15:20.",
+      "source": "Alarm panel log",
+      "reliability": "high"
+    },
+    {
+      "id": "B2",
+      "keywords": [
+        "water",
+        "footprints",
+        "wet",
+        "chlorine"
+      ],
+      "text": "Wet footprints smelling of pool chlorine were found next to the trophy case.",
+      "source": "Caretaker report",
+      "reliability": "medium"
+    },
+    {
+      "id": "B3",
+      "keywords": [
+        "note",
+        "message",
+        "cipher",
+        "code"
+      ],
+      "text": "A scrap of paper in the trophy case reads: HMJHP YMJ HQNSNH HZUGTFWI. It is a Caesar cipher with shift 5.",
+      "source": "Evidence bag B-3",
+      "reliability": "high"
+    },
+    {
+      "id": "B4",
+      "keywords": [
+        "wrapper",
+        "bandage",
+        "polish"
+      ],
+      "text": "A bandage wrapper smeared with trophy polish was found under the spectator bench.",
+      "source": "Photo evidence",
+      "reliability": "high"
+    },
+    {
+      "id": "B5",
+      "keywords": [
+        "pool",
+        "lifeguard",
+        "coach",
+        "swimming"
+      ],
+      "text": "The lifeguard log shows Coach Kernel supervising swim practice at the pool until 15:25.",
+      "source": "Pool lifeguard log",
+      "reliability": "high"
+    },
+    {
+      "id": "B6",
+      "keywords": [
+        "badge",
+        "clinic",
+        "nurse",
+        "door"
+      ],
+      "text": "The clinic door badge scan shows Nurse Neuron leaving the Clinic at 15:05.",
+      "source": "Clinic door badge scan",
+      "reliability": "high"
+    },
+    {
+      "id": "B7",
+      "keywords": [
+        "video",
+        "call",
+        "dean",
+        "admin"
+      ],
+      "text": "A recorded video call shows Dean Dropout in the Admin Block until 15:30.",
+      "source": "Video call recording",
+      "reliability": "high"
+    },
+    {
+      "id": "B8",
+      "keywords": [
+        "lab",
+        "sign-out",
+        "student",
+        "robotics"
+      ],
+      "text": "The Robotics Lab sign-out sheet shows Student Softmax leaving at 15:16.",
+      "source": "Lab sign-out sheet",
+      "reliability": "high"
+    }
+  ],
+  "late_clues": [
+    {
+      "id": "BT1",
+      "keywords": [
+        "tip",
+        "anonymous"
+      ],
+      "text": "Anonymous message: \"The Coach did it, I saw him carrying something shiny!\"",
+      "source": "Anonymous text message",
+      "reliability": "low"
+    }
+  ]
+}
